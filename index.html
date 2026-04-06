@@ -823,6 +823,48 @@ const EXERCISES_DB = [
   // FRANCA/JONAS — Custom
   { id:'fwc1', name:'Plank', muscle:'Core', secondary:'Shoulders, Glutes', equipment:'Bodyweight', tip:'Unterarme auf der Matte, Körper in einer geraden Linie. Alles anspannen: Po, Core, Oberschenkel. Dauer progressiv steigern.', timed:true },
   { id:'fwc2', name:'Flachbank Drücken (KH / Maschine)', muscle:'Push — Brust', secondary:'Schultern, Trizeps', equipment:'Dumbbell', tip:'Schulterblätter zurückziehen und in die Bank drücken. Volle Bewegungsamplitude. Trainiert die gesamte Brust.' },
+  // ── AUS FT TRACKER ──
+  // Push — Brust
+  { id:'e1',  name:'Bench Press (Langhantel)', muscle:'Push — Brust', secondary:'Trizeps, Schultern', equipment:'Barbell', tip:'Schulterblätter zusammenziehen, Füße flach. Das Grundfundament für Brustmasse und Druckkraft.' },
+  { id:'e2',  name:'Schrägbank Drücken (KH)', muscle:'Push — Brust', secondary:'Vordere Schulter', equipment:'Dumbbell', tip:'30–45° Neigung trifft die obere Brust. Volle Bewegungsamplitude für maximale Dehnung und Kontraktion.' },
+  { id:'e4',  name:'Dips', muscle:'Push — Brust', secondary:'Trizeps', equipment:'Bodyweight', tip:'Oberkörper leicht nach vorne neigen für mehr Brustfokus. Tief gehen für die volle Dehnung.' },
+  { id:'e5',  name:'Push-Ups', muscle:'Push — Brust', secondary:'Trizeps, Core', equipment:'Bodyweight', tip:'Einfach und effektiv. Füße erhöht für obere Brust. Mit Tempo die Schwierigkeit steigern.' },
+  // Push — Schultern
+  { id:'e11', name:'Schulterdrücken (Langhantel)', muscle:'Push — Schultern', secondary:'Trizeps, Obere Brust', equipment:'Barbell', tip:'Vertikal drücken, Core angespannt, volle Streckung oben. Das Grundfundament für Schultermasse.' },
+  { id:'e14', name:'Arnold Press', muscle:'Push — Schultern', secondary:'Trizeps', equipment:'Dumbbell', tip:'Rotationsbewegung trifft alle drei Deltaköpfe. Größere ROM als normales KH-Drücken.' },
+  { id:'ex01', name:'Schulterdrücken (Maschine)', muscle:'Push — Schultern', secondary:'Trizeps', equipment:'Machine', tip:'Schulterblätter zurückziehen und stabil halten, kein Hohlkreuz. Ideal für hohe Volumen ohne Stabilitätsanforderung.' },
+  { id:'ex02', name:'Kabel Seitheben', muscle:'Push — Schultern', secondary:'Traps', equipment:'Cable', tip:'Konstante Spannung durch den gesamten Bewegungsweg. Ellbogen minimal gebeugt, Schulter nicht hochziehen. Perfekt für Dropsätze.' },
+  { id:'ex08', name:'Schulter Außenrotation (Band)', muscle:'Push — Schultern', secondary:'Rotator Cuff', equipment:'Bodyweight', tip:'Ellbogen bei 90°, langsame Exzentrik, Schulterblatt stabil. Unverzichtbar für Schultergesundheit.' },
+  { id:'ex12', name:'Upright Row (Kabel)', muscle:'Push — Schultern', secondary:'Traps, Bizeps', equipment:'Cable', tip:'Ellbogen höher als Handgelenke führen, Bewegung auf Schulterhöhe stoppen. Kabelversion reduziert Handgelenkbelastung.' },
+  { id:'ex13', name:'Vorderes Seitheben', muscle:'Push — Schultern', secondary:'Obere Brust', equipment:'Dumbbell', tip:'Daumen leicht nach oben, kontrollierte Bewegung ohne Schwung. Isoliert die vorderen Deltaköpfe.' },
+  // Push — Trizeps
+  { id:'e19', name:'Close-Grip Bench Press', muscle:'Push — Trizeps', secondary:'Brust', equipment:'Barbell', tip:'Hände schulterbreit, Ellbogen angelegt. Beste Verbundübung für Trizepsmasse.' },
+  { id:'e21', name:'Skull Crushers', muscle:'Push — Trizeps', secondary:'', equipment:'Barbell', tip:'Stange zur Stirn senken, Ellbogen fixiert. Hervorragend für den langen und medialen Trizepskopf.' },
+  { id:'e22', name:'Trizeps Dips', muscle:'Push — Trizeps', secondary:'Brust', equipment:'Bodyweight', tip:'Aufrechter Oberkörper hält den Fokus auf Trizeps. Gewicht hinzufügen, wenn das eigene Körpergewicht zu leicht wird.' },
+  // Pull — Rücken
+  { id:'e6',  name:'Pull-Ups (Klimmzüge)', muscle:'Pull — Rücken', secondary:'Bizeps, Core', equipment:'Bodyweight', tip:'Beste Übung für Rückenbreite. Toter Hang unten, Ellbogen Richtung Hüfte führen.' },
+  { id:'e7',  name:'Barbell Row', muscle:'Pull — Rücken', secondary:'Bizeps, Hintere Schulter', equipment:'Barbell', tip:'Rücken gerade, zur unteren Brust ziehen. Schwere Last möglich — daher ideal für Masse.' },
+  // Pull — Bizeps
+  { id:'e15', name:'Bizeps Curl (Langhantel)', muscle:'Pull — Bizeps', secondary:'Unterarme', equipment:'Barbell', tip:'Schwere Last für Bizepsstärke und -masse. Ellbogen fixiert, volle Streckung unten.' },
+  { id:'e16', name:'Schrägbank Curl (KH)', muscle:'Pull — Bizeps', secondary:'Unterarme', equipment:'Dumbbell', tip:'Schrägposition schafft maximale Dehnung am langen Kopf. Hervorragend für den Bizepsgipfel.' },
+  { id:'e17', name:'Hammer Curl', muscle:'Pull — Bizeps', secondary:'Brachialis, Unterarme', equipment:'Dumbbell', tip:'Neutraler Griff trifft Brachialis und Brachioradialis. Fügt Armdicke und Unterarmkraft hinzu.' },
+  { id:'e18', name:'Kabel Curl', muscle:'Pull — Bizeps', secondary:'Unterarme', equipment:'Cable', tip:'Konstante Spannung durch die gesamte Bewegung. Ideal als Finisher für maximalen Pump.' },
+  // Core
+  { id:'e29', name:'Plank (Unterarmstütz)', muscle:'Core', secondary:'Schultern, Po', equipment:'Bodyweight', tip:'Isometrische Anti-Extension. Alles anspannen: Po, Core, Oberschenkel. Dauer progressiv steigern.', timed:true },
+  { id:'e30', name:'Hanging Leg Raise', muscle:'Core', secondary:'Hip Flexors', equipment:'Bodyweight', tip:'Beste Unterbauchübung. Becken am oberen Punkt kippen für volle Aktivierung.' },
+  { id:'e31', name:'Ab Wheel Rollout', muscle:'Core', secondary:'Lats, Schultern', equipment:'Bodyweight', tip:'Extreme Anti-Extension. Erst von den Knien, Lendenwirbel niemals durchhängen lassen.' },
+  { id:'ex09', name:'Copenhagen Side Plank', muscle:'Core', secondary:'Adduktoren', equipment:'Bodyweight', tip:'Hüfte gerade ausgerichtet, Adduktoren aktiv einsetzen. Schützt vor Leistenzerrungen.', timed:true },
+  { id:'ex17', name:'Dragon Flag', muscle:'Core', secondary:'Lats, Po', equipment:'Bodyweight', tip:'Rigide Körperlinie halten, Lendenwirbel darf nie durchhängen. Eine der anspruchsvollsten Core-Übungen.' },
+  // Po
+  { id:'e35', name:'Sumo Deadlift (Langhantel)', muscle:'Po', secondary:'Hamstrings, Innen-Oberschenkel', equipment:'Barbell', tip:'Weite Standbreite verlagert Fokus auf Po und Adduktoren. Zehen 45° nach außen, Boden auseinanderdrücken.' },
+  // Athletik
+  { id:'ex04', name:'Box Jumps', muscle:'Athletik', secondary:'Quads, Po', equipment:'Bodyweight', tip:'Voller Gegenschwung mit den Armen, weiche Landung mit gebeugten Knien. Fokus auf maximale Sprunghöhe.' },
+  { id:'ex05', name:'Depth Jumps', muscle:'Athletik', secondary:'Quads, Po', equipment:'Bodyweight', tip:'Von 40–50 cm Box absteigen, Bodenkontaktzeit minimieren. Trainiert die Dehn-Verkürzungs-Kette.' },
+  { id:'ex06', name:'Lateral Bounds', muscle:'Athletik', secondary:'Po, Core', equipment:'Bodyweight', tip:'Maximale Weite seitlich springen, einbeinige Landung stabil halten. Entwickelt Lateralgeschwindigkeit.' },
+  { id:'ex07', name:'Angriffsprung (3-Schritt)', muscle:'Athletik', secondary:'Core, Schultern', equipment:'Bodyweight', tip:'Vollständiger Anlauf, voller Armschwung. Fokus auf Absprungtechnik.' },
+  { id:'ex14', name:'Agility Ladder Footwork', muscle:'Athletik', secondary:'Core', equipment:'Bodyweight', tip:'2 Schritte vor – 1 zurück in tiefer Position. Reaktion und Beweglichkeit trainieren.', timed:true },
+  { id:'ex15', name:'Medizinball Slam', muscle:'Athletik', secondary:'Core, Schultern, Lats', equipment:'Bodyweight', tip:'Gesamte Körperspannung aufbauen, explosive Abwärtsbewegung. Volle Überkopfstreckung.' },
+  { id:'ex16', name:'Reaktionssprint + Sprünge', muscle:'Athletik', secondary:'Beine, Core', equipment:'Bodyweight', tip:'Sofort auf Signal reagieren, maximale Beschleunigung. Danach 3 Maximalsprünge.', timed:true },
 ];
 
 const STORAGE = {
